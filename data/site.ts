@@ -24,7 +24,7 @@ export const site = {
     "I build systems that stay correct while several things change them at once: concurrent edits, batch expiry, payment state, and extracted records.",
 
   intro:
-    "Full-stack developer (React, Next.js, Node.js, Express, MongoDB, TypeScript) who ships production software end to end: a live flight booking platform with Stripe, an offline multi-cashier POS system, and AI-powered SaaS products. Currently Oracle APEX Developer on Invenzra, a live inventory platform. Upwork Rising Talent, 100% Job Success.",
+    "Full-stack developer (React, Next.js, Node.js, Express, MongoDB, TypeScript) who ships production software end to end: a live flight booking platform with Stripe, an offline multi-cashier POS system, and AI-powered SaaS products. Upwork Rising Talent, 100% Job Success.",
 
   contact: {
     email: "muhammadhassan2326@gmail.com",
@@ -71,8 +71,8 @@ export const site = {
     {
       id: "meridian-fares",
       name: "Meridian Fares",
-      kind: "Flight booking · edge commerce",
-      year: "2026",
+      kind: "Flight booking · Upwork client work",
+      year: "2026 - Present",
       summary:
         "Live flight search and booking platform on Cloudflare's edge with multi-city routing, 24+ currencies, and tamper-resistant Stripe checkout.",
       detail: [
@@ -106,7 +106,7 @@ export const site = {
         "Stock, orders and warehousing in one system: counts stay accurate across every warehouse, batch and sales channel.",
       detail: [
         "A live inventory management platform for teams that move real product. Items are tracked by batch, serial and bin location across multiple warehouses, with reorder points that raise alerts before stock runs out.",
-        "Built on Oracle APEX, where I work as a developer on the production application: interactive forms and reports for stock and inventory operations, and PL/SQL for validation, data processing and scheduled routines.",
+        "Built on Oracle APEX, where I worked on the production application: interactive forms and reports for stock and inventory operations, and PL/SQL for validation, data processing and scheduled routines.",
       ],
       stack: ["Oracle APEX", "PL/SQL", "Oracle SQL 19c", "Interactive Reports", "ORDS"],
       live: "https://www.invenzra.com/",
@@ -249,14 +249,6 @@ export const site = {
 
   timeline: [
     {
-      period: "Aug 2026 - Present",
-      title: "Oracle APEX Developer",
-      place: "Invenzra · Islamabad, Pakistan (On-site)",
-      notes: [
-        "Develop a stock and inventory management platform on Oracle APEX in live production: interactive forms, reports, and PL/SQL workflow automation, validation, and scheduled routines.",
-      ],
-    },
-    {
       period: "Jan 2025 - Present",
       title: "Full Stack Developer (Freelance)",
       place: "Upwork & Fiverr · Remote",
@@ -265,12 +257,20 @@ export const site = {
       ],
     },
     {
-      period: "2026",
+      period: "2026 - Present",
       title: "Full-Stack Software Engineer",
       place: "Meridian Fares · Upwork Client Project (Remote)",
       notes: [
-        "Built and deployed a live flight search and booking platform on Cloudflare's edge with CSP/HSTS headers, cron workers, 2-6 leg multi-city search, dynamic pricing, and 24+ currencies.",
+        "Building and deploying a live flight search and booking platform on Cloudflare's edge with CSP/HSTS headers, cron workers, 2-6 leg multi-city search, dynamic pricing, and 24+ currencies.",
         "Implemented server-side repricing, HMAC-SHA256 quote verification, idempotent Stripe webhooks, admin PNR/e-ticket workflows, and 100/100 Lighthouse SEO, Accessibility, and Best Practices.",
+      ],
+    },
+    {
+      period: "Aug 2026 - Dec 2026",
+      title: "Oracle APEX Developer",
+      place: "Invenzra · Islamabad, Pakistan (On-site)",
+      notes: [
+        "Developed a stock and inventory management platform on Oracle APEX in live production: interactive forms, reports, and PL/SQL workflow automation, validation, and scheduled routines.",
       ],
     },
     {
